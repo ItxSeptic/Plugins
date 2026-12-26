@@ -173,9 +173,4 @@ public final class VolcanoGenerator extends ChunkGenerator {
         }
         return true;
     }
-
-    @Override
-    public boolean shouldGenerateMobSpawns() {
-        return true;
-    }
 }
