@@ -1,0 +1,12 @@
+name: VoidDepths
+version: 1.0.0
+main: me.voiddepths.VoidDepthsPlugin
+api-version: '1.21.11'
+commands:
+  depths:
+    description: Visit or leave the volcanic depths
+    usage: /depths [leave]
+    permission: voiddepths.command
+permissions:
+  voiddepths.command:
+    default: op

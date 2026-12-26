@@ -1,0 +1,6 @@
+# Name of the overworld whose void leads to the depths
+overworld: world
+# Name of the new dimension
+depths-world: void_depths
+# How many blocks below the overworld's bottom (y -64) you must fall
+trigger-depth: 10
